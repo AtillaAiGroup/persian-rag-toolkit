@@ -9,6 +9,14 @@ answers that refuse when the evidence is not there.**
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 [![AtillAI](https://img.shields.io/badge/by-AtillAI-orange)](https://atillai.ir)
 
+![Retrieval results on the labelled Persian fixture: BM25, dense hashing baseline and hybrid RRF](docs/assets/results.svg)
+
+![Architecture: normalisation and chunking feeding parallel BM25 and dense lanes, fused by RRF into cited answers](docs/assets/architecture.svg)
+
+*Figures are generated from live measurements, not illustrations — regenerate with
+`PYTHONPATH=src python3 scripts/plot_results.py` (12-document / 18-query labelled
+fixture; the dense leg is the bundled offline hashing baseline).*
+
 Most RAG tutorials assume English. Persian breaks their assumptions in four
 places: Arabic/Persian code-point mixing (ي/ی, ك/ک), three digit systems,
 inconsistent ZWNJ usage, and morphology that makes exact-term matching both
