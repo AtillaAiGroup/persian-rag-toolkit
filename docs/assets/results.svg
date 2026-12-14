@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img">
+<rect width="1200" height="640" fill="#FBF6EA"/>
+<rect width="1200" height="118" fill="#173F35"/>
+<rect x="28" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 34.5 102.5)"/><rect x="72" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 78.5 102.5)"/><rect x="116" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 122.5 102.5)"/><rect x="160" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 166.5 102.5)"/><rect x="204" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 210.5 102.5)"/><rect x="248" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 254.5 102.5)"/><rect x="292" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 298.5 102.5)"/><rect x="336" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 342.5 102.5)"/><rect x="380" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 386.5 102.5)"/><rect x="424" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 430.5 102.5)"/><rect x="468" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 474.5 102.5)"/><rect x="512" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 518.5 102.5)"/><rect x="556" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 562.5 102.5)"/><rect x="600" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 606.5 102.5)"/><rect x="644" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 650.5 102.5)"/><rect x="688" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 694.5 102.5)"/><rect x="732" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 738.5 102.5)"/><rect x="776" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 782.5 102.5)"/><rect x="820" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 826.5 102.5)"/><rect x="864" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 870.5 102.5)"/><rect x="908" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 914.5 102.5)"/><rect x="952" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 958.5 102.5)"/><rect x="996" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 1002.5 102.5)"/><rect x="1040" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 1046.5 102.5)"/><rect x="1084" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 1090.5 102.5)"/><rect x="1128" y="96" width="13" height="13" fill="#2AA198" opacity="0.85" transform="rotate(45 1134.5 102.5)"/><rect x="1172" y="96" width="13" height="13" fill="#C75B39" opacity="0.85" transform="rotate(45 1178.5 102.5)"/>
+<text x="56" y="52" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#FBF6EA">Persian RAG Toolkit</text>
+<text x="56" y="84" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#E9DCC3">Retrieval on a labelled fixture · 12 documents · 18 queries · 12 chunks · one relevant document per query</text>
+<line x1="300" y1="178" x2="300" y2="516" stroke="#E9DCC3" stroke-width="1.5"/>
+<text x="300" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#173F35">0.00</text>
+<line x1="478" y1="178" x2="478" y2="516" stroke="#E9DCC3" stroke-width="1.5"/>
+<text x="478" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#173F35">0.25</text>
+<line x1="655" y1="178" x2="655" y2="516" stroke="#E9DCC3" stroke-width="1.5"/>
+<text x="655" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#173F35">0.50</text>
+<line x1="832" y1="178" x2="832" y2="516" stroke="#E9DCC3" stroke-width="1.5"/>
+<text x="832" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#173F35">0.75</text>
+<line x1="1010" y1="178" x2="1010" y2="516" stroke="#E9DCC3" stroke-width="1.5"/>
+<text x="1010" y="168" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#173F35">1.00</text>
+<text x="56" y="248" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#173F35">Recall@1</text>
+<rect x="300" y="196" width="670.6" height="26" rx="4" fill="#0E6B5C"/>
+<text x="983" y="215" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.944</text>
+<rect x="300" y="229" width="631.1" height="26" rx="4" fill="#2AA198"/>
+<text x="943" y="248" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.889</text>
+<rect x="300" y="262" width="670.6" height="26" rx="4" fill="#C75B39"/>
+<text x="983" y="281" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.944</text>
+<text x="56" y="366" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#173F35">Recall@3</text>
+<rect x="300" y="314" width="710.0" height="26" rx="4" fill="#0E6B5C"/>
+<text x="1022" y="333" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">1.000</text>
+<rect x="300" y="347" width="670.6" height="26" rx="4" fill="#2AA198"/>
+<text x="983" y="366" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.944</text>
+<rect x="300" y="380" width="670.6" height="26" rx="4" fill="#C75B39"/>
+<text x="983" y="399" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.944</text>
+<text x="56" y="484" font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#173F35">MRR</text>
+<rect x="300" y="432" width="690.3" height="26" rx="4" fill="#0E6B5C"/>
+<text x="1002" y="451" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.972</text>
+<rect x="300" y="465" width="656.5" height="26" rx="4" fill="#2AA198"/>
+<text x="968" y="484" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.925</text>
+<rect x="300" y="498" width="680.4" height="26" rx="4" fill="#C75B39"/>
+<text x="992" y="517" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" font-weight="600" fill="#173F35">0.958</text>
+<rect x="300" y="544" width="18" height="18" rx="3" fill="#0E6B5C"/>
+<text x="326" y="559" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#173F35">BM25 only</text>
+<rect x="540" y="544" width="18" height="18" rx="3" fill="#2AA198"/>
+<text x="566" y="559" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#173F35">Dense (hashing)</text>
+<rect x="780" y="544" width="18" height="18" rx="3" fill="#C75B39"/>
+<text x="806" y="559" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#173F35">Hybrid · RRF</text>
+<text x="56" y="592" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#173F35">Grounded-answer probes: supported question grounded = True; two unsupported questions refused (grounded = False, False).</text>
+<text x="56" y="618" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#173F35">Dense leg is the offline hashing baseline — plug in a real embedder for production.</text>
+<text x="1144" y="618" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#C75B39">atillai.ir</text></svg>
